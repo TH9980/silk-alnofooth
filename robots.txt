@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://slk-lnfwdh-llshhn-lbry.onrender.com/sitemap.xml
